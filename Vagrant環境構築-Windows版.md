@@ -35,9 +35,8 @@ Sample
 解りやすい場所に任意のディレクトリを作成し、その中に移動。```vagrant init VM名```を実行する。(Sample通りに作ったなら、VM名はcentos65)  
 Vagrantfileが生成されるので、場所を覚えておく。(後で修正することもある)  
 
-# 環境設定
-ネットワーク設定(これをやらないと通信に時間がかかるので最初にやる)
-### Vagrantfileに以下を追記(off部分をonにしてる人もいるが、上手くいかなかったので要調査)
+# ネットワーク設定(これをやらないと通信に時間がかかるので最初にやる)
+Vagrantfileに以下を追記(off部分をonにしてる人もいるが、上手くいかなかったので要調査)
 ```ruby
 config.vm.provider :virtualbox do |vb|
     vb.customize ["modifyvm", :id, "--natdnsproxy1", "off"]
