@@ -56,8 +56,8 @@ gem update
 overwriteはわからなければ全部[y]でOK。
 
 ## railsアプリ構築
-プロジェクトのフォルダを生成  
-rbenv localでプロジェクトのrubyのバージョンを固定
+プロジェクトのディレクトリを生成  
+ディレクトリに入ってrbenv localでプロジェクトのrubyのバージョンを固定
 ### budleのgemを入れて初期化
 ```bash
 gem install bundle
@@ -66,6 +66,7 @@ bundle init
 ### Gemfileにrails追加
 ```echo 'gem "rails"' >> Gemfile```(元々書かれてるバージョンもあるので中身見た方が良い)  
 ### railsをインストールしてプロジェクト生成
+RSpec入れるのでtest::unitは組み込まない。
 ```bash
 bundle install --path vendor/bundle
 bundle exec rails new . -T
@@ -86,21 +87,17 @@ end
 bundle update
 ```
 
-## gem初期化
+## RSpecとspring初期化
 ```bash
 bundle exec rails g rspec:install
 bundle exec spring binstub --all
 ```
 
-## rails rspec rakeでbundle execを省略する
-プロジェクトディレクトリに入って  
+## rails rspec rakeでbundle execを省略する 
 ```bash
 direnv allow
 echo 'export PATH=$PWD/bin:$PATH' >> .envrc
 ```  
-
-# CentOSのファイアーウォールを切る
-```chkconfig iptables off```
 
 # Rails起動
 ```rails s```で起動すればブラウザでアクセス出来る。構築完了。
