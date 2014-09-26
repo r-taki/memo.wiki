@@ -3,7 +3,7 @@ Vagrantfileの詳細はまた後で。
 # VirtualBoxのインストール
 https://www.virtualbox.org/wiki/Downloads  
 OSに合わせたインストーラをダウンロードしてインストール。  
-他のVMでも良いが、解説はVirtualBoxを利用。
+他のVMでも良いが、解説ではVirtualBoxを利用。
 
 # vagrantのインストール
 https://www.vagrantup.com/downloads.html  
