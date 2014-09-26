@@ -23,7 +23,7 @@ vagrantにVMを追加する。
 Sample  
 ```vagrant box add centos65 http://developer.nrel.gov/downloads/vagrant-boxes/CentOS-6.5-x86_64-v20140504.box```  
 
-結構時間がかかるので、休憩に行くと良い。  
+結構時間がかかるので、休憩。  
 
 # プロジェクトの準備
 解りやすい場所に任意のディレクトリを作成し、	その中に移動。```vagrant init VM名```を実行する。(Sample通りに作ったなら、VM名はcentos65)  
