@@ -50,7 +50,10 @@ end
 sshでログイン。Windowsの場合はPuttyかなんかのsshクライアントが必要となるのでインストールする。  
 
 ログイン先は 127.0.0.1:2222  
-IDとPASSはvagrant  
+IDとPASSはvagrant
+
+ログインしたらCentOSのファイアーウォールを切る
+```chkconfig iptables off```
 
 以上で準備完了
 
