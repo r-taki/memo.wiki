@@ -57,4 +57,4 @@ IDとPASSはvagrant
 
 以上で準備完了
 
-railsアプリを作る場合は、railsアプリケーションの作り方に進む
+railsアプリを作る場合は、[Railsアプリケーションの作り方](https://github.com/r-taki/memo/wiki/Vagrant%E7%92%B0%E5%A2%83%E3%81%A7%E3%81%AErails%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9(CentOS))参照
