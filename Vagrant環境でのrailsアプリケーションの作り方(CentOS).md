@@ -78,10 +78,11 @@ group :development, :test do
   gem 'rspec-rails'
   gem 'guard-rspec'
   gem 'spring-commands-rspec'
-  gem 'factory_girl_rails'
+  # gem 'factory_girl_rails'
   gem 'spring'
 end
 ```
+factory_girlは設定が必要なので後で入れる。(任意)
 いらなければcoffeeとかも消して、bundle update  
 ```bash
 bundle update
