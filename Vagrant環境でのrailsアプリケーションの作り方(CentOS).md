@@ -99,7 +99,7 @@ bundle exec spring binstub --all
 echo 'export PATH=$PWD/bin:$PATH' >> .envrc
 direnv allow
 ```  
-.envrcにexport書く時、allowしろってエラー出るけど、allowするので気にしない。
+.envrcにexport書く時、allowしろってエラー出ても、allowするので気にしない。
 
 # Rails起動
 ```rails s```で起動すればブラウザでアクセス出来る。構築完了。
