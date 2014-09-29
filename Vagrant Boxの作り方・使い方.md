@@ -1,6 +1,6 @@
 環境別にbox作っとくと、壊して作り直してがスムーズに出来て便利。
 
-#boxの作り方
+# boxの作り方
 任意の環境を作成  
 MACアドレス重複を回避するため、↓のコマンドを実行  
 
@@ -12,6 +12,11 @@ MACアドレス重複を回避するため、↓のコマンドを実行
 
 package.boxがVagrantfileと同じディレクトリに生成される。
 
+# boxの使い方
 作ったboxは、初期のbox追加と同じように  
 ```vagrant box add centos65_custom package.box```  
-みたいな感じで追加してやる。
+みたいな感じで追加すれば使えるようになる。
+
+任意のディレクトリに移動して、```vagrant init box名```  
+
+Vagrantfileを修正して、いつも通りvagrant upで利用する。
