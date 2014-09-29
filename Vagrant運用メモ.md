@@ -5,7 +5,7 @@ box化したい環境のMACアドレス重複を回避
 ↓のコマンドを実行  
 
 ```sudo ln -s -f /dev/null /etc/udev/rules.d/70-persistent-net.rules```  
-参考：<a href="http://yyfor.blog.fc2.com/blog-entry-8.html" target="_blank">Vagrant Box化する際に必ずやっておくとこ</a>
+>参考：<a href="http://yyfor.blog.fc2.com/blog-entry-8.html" target="_blank">Vagrant Box化する際に必ずやっておくとこ</a>
 
 環境をbox化
 ```vagrant package```
