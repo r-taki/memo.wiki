@@ -17,6 +17,6 @@ package.boxがVagrantfileと同じディレクトリに生成される。
 ```vagrant box add centos65_custom package.box```  
 みたいな感じで追加すれば使えるようになる。
 
-任意のディレクトリに移動して、```vagrant init box名```  
+追加したら、任意のディレクトリに移動して```vagrant init box名```  
 
 Vagrantfileを修正して、いつも通りvagrant upで利用する。
