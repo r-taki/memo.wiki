@@ -12,6 +12,6 @@ box化したい環境のMACアドレス重複を回避
 
 package.boxがVagrantfileと同じディレクトリに生成される。
 
-作ったboxは、初期のbox追加と同じように
-```vagrant box add centos65_custom package.box```
+作ったboxは、初期のbox追加と同じように  
+```vagrant box add centos65_custom package.box```  
 みたいな感じで追加してやる。
