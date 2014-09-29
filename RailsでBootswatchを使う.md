@@ -1,16 +1,20 @@
 #Gemfileにtherubyracerを追加。
-gem 'therubyracer'
+```gem 'therubyracer'```
 
 #Gemfileにbootswatchを追加
+```
 gem 'twitter-bootswatch-rails'
 gem 'twitter-bootswatch-rails-helpers'
+```
 
-bundle install
+```bundle install```
 
 #bootswatch初期化(cosmoのテンプレート使う場合)
-$ bundle exec rails g bootswatch:install cosmo
-$ bundle exec rails g bootswatch:import cosmo
-$ bundle exec rails g bootswatch:layout cosmo
+```
+bundle exec rails g bootswatch:install cosmo
+bundle exec rails g bootswatch:import cosmo
+bundle exec rails g bootswatch:layout cosmo
+```
 
 #設定
 app/assets/stylesheets/application.cssに
