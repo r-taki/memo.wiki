@@ -19,5 +19,5 @@ Tools > Deployment > Automatic Upload にチェックを入れると、Localの�
 
 # 除外ファイルの追加
 RubyMine Gem Managerが裏で色々やっちゃうのを避けるために  
-Tools > Deployment > Options > Exclude items by name に bundle*  
+Tools > Deployment > Options > Exclude items by name に ```bundle\*```  
 を追加しておくと良い(bundler派の人はbundler*)  
