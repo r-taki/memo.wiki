@@ -33,5 +33,5 @@ LocalとVagrant環境で差異のあるソースの一覧が表示される。
 
 # 注意点
 - Gemの追加などはVagrant環境で行う前提、RubyMine側でbundle installとかは行わない。
-- ↑の理由は、RubyMineのターミナルで利用するRubyの指定に、Vagrant環境のRubyが使えない(？)から。
+- ↑の理由は、RubyMineのターミナルで利用するRubyにVagrant環境のRubyが指定できない(？)から。
 - rails generateとかも、Vagrant環境で実行してから、localに持ってくる形で使う。
