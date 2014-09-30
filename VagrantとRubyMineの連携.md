@@ -7,7 +7,7 @@ ruby2.1.3だとdebaseが入らないので注意。(原因は未調査)
 2.1.2なら入る。 
 
 # Vangrant環境の指定
-Setting > Vagrant  
+Setting > Vagrant > Instance folder に  
 利用したい環境のVagrantfileがあるディレクトリを指定
 
 # LocalとVagrant環境のソース連携
