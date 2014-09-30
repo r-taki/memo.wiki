@@ -15,7 +15,7 @@ Tools > Deployment > Automatic Upload にチェックを入れると、Localの�
 ※Automatic Uploadで行われるのはLocal→VagrantであってVagrant環境を変更してもLocalには反映されない。
 
 ## 注意点
-一回ローカル消してvagrantからコピーしよう、とか思った時にAutomatic Uploadオンにしとくとvagrant環境の方も消えるので注意
+一回ローカル消してVagrantからコピーしよう、とか思った時にAutomatic UploadオンにしとくとVagrant環境の方も消えるので注意
 
 # 除外ファイルの追加
 RubyMine Gem Managerが裏で色々やっちゃうのを避けるために  
