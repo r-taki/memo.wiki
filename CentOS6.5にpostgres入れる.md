@@ -5,7 +5,11 @@
 ```PGDATA=/var/lib/pgsql/data; export PGDATA```
 
 # postgresユーザーでdbinit
-```sudo su postgres```  
-```PGDATA\/dbinit```
+```
+sudo su postgres
+PGDATA/dbinit
+```  
+
+
 
 
