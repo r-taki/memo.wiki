@@ -6,6 +6,6 @@
 
 # postgresユーザーでdbinit
 ```sudo su postgres```  
-```PGDATA/dbinit```
+```PGDATA\/dbinit```
 
 
