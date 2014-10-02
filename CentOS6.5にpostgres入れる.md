@@ -7,7 +7,8 @@
 # postgresユーザーでdbinit
 ```
 sudo su postgres
-PGDATA/dbinit
+cd /var/lib/pgsql/data
+dbinit
 ```  
 
 
