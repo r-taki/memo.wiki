@@ -14,6 +14,7 @@ Setting > Vagrant > Instance folder に
 RubyMine Gem Managerに裏で色々やられると同期で面倒なことになるため  
 Tools > Deployment > Options > Exclude items by name に ```bundle*```  
 を追加しておく(bundler派の人はbundler*)  
+環境によって外すディレクトリは色々増えていくのでそこは好みで
 
 # LocalとVagrant環境のソース連携
 ## LocalからVagrant環境へのソースの自動適応
