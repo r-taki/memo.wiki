@@ -16,8 +16,8 @@ sudo service postgresql restart
 ```  
 #pgadminも入れる
 以下参考にして入れる
->参考
->http://www.tomoyan.net/dokuwiki/linux/centos_rpmfusion
+>参考  
+>http://www.tomoyan.net/dokuwiki/linux/centos_rpmfusion  
 >http://ftp-srv2.kddilabs.jp/Linux/distributions/fedora/epel/6/x86_64/epel-release-6-8.noarch.rpm
 
 
