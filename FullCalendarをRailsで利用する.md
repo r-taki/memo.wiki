@@ -7,8 +7,8 @@ Gemfileに```gem 'fullcalendar-rails'```入れて```bundle install```
 jsとcssに```require fullcalendar```追加
 
 # 設置
-
-```js calendar.js
+calendar.js作って
+```js
 $(document).ready(function() {
     $('#calendar').fullCalendar({
     })
