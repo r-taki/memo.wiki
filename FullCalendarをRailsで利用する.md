@@ -14,3 +14,8 @@ $(document).ready(function() {
     })
 });
 ```
+
+配置したい場所に
+```html
+<div id="calendar"></div>
+```
