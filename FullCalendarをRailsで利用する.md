@@ -19,3 +19,5 @@ $(document).ready(function() {
 ```html
 <div id="calendar"></div>
 ```
+
+これだけ
