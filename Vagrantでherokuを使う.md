@@ -1,0 +1,22 @@
+# サインアップ
+https://www.heroku.com/ からSign up for Heroku for freeからサインアップ。  
+
+# アプリケーション生成
+ダッシュボードから右上の＋クリック。  
+App NameとRegion指定して、Create Add。
+
+# 操作
+とりあえずherokuに接続。  
+```heroku login``` でメールアドレスとパスを聞かれるので入力。  
+すると、herokuに公開鍵登録して良いか聞かれるので、[Y]で許可。  
+(公開鍵作ってなかった場合、多分事前に作る必要あり)  
+
+と、ここでエラー発生。  
+
+Uploading SSH public key /home/vagrant/.ssh/id_rsa.pub... failed  
+ !    Encoding error. Please ensure that all data in the request can be interpreted as UTF-8.  
+
+なんかエンコーディングがダメとのこと。  
+id_rsa.pub確認すると、コメント部分に日本語を発見。日本語のコメントを消して再度```heroku login```で成功。  
+
+
