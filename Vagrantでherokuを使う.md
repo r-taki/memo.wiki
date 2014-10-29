@@ -31,4 +31,9 @@ Uploading SSH public key /home/vagrant/.ssh/id_rsa.pub... failed
 なんかエンコーディングがダメとのこと。  
 id_rsa.pub確認すると、コメント部分に日本語を発見。日本語のコメントを消して再度```heroku login```で成功。  
 
-# 
+# Git
+herokuのダッシュボードからPersonal Appsを確認すると、「アプリケーション生成」で作ったアプリケーションが追加されているので、それをクリック。  
+codeのタブを確認すると、コマンドのサンプルが書かれているので、参考にしてソースをプッシュ。  
+  
+今回は、既に作成してあるアプリケーションをherokuに移行するのが目的だったので、対象アプリケーションのディレクトリに移動して、```heroku git:remote -a appname```  
+```git push heroku master```
