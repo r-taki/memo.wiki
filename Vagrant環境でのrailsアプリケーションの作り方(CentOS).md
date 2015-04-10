@@ -71,6 +71,8 @@ RSpec入れるのでtest::unitは組み込まない。
 bundle install --path vendor/bundle
 bundle exec rails new . -T
 ```
+nokogiriで落ちるなら  
+```bundle config build.nokogiri --use-system-libraries```
 
 ### gemfile修正(色々追加)
 ```ruby
